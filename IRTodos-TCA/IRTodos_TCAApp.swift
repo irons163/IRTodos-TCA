@@ -6,12 +6,18 @@
 //
 
 import SwiftUI
+import ComposableArchitecture
 
 @main
 struct IRTodos_TCAApp: App {
+    private let store = Store(
+        initialState: AppState(),
+        reducer: { appReducer }
+    )
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(store: store)
         }
     }
 }

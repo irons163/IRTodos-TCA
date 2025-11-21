@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4AAFD9822ECDD426002C8615 /* ComposableArchitecture in Frameworks */ = {isa = PBXBuildFile; productRef = 4AAFD9812ECDD426002C8615 /* ComposableArchitecture */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		4AAFD9642ECDCD6E002C8615 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4AAFD9822ECDD426002C8615 /* ComposableArchitecture in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +117,7 @@
 			);
 			name = "IRTodos-TCA";
 			packageProductDependencies = (
+				4AAFD9812ECDD426002C8615 /* ComposableArchitecture */,
 			);
 			productName = "IRTodos-TCA";
 			productReference = 4AAFD9562ECDCD6C002C8615 /* IRTodos-TCA.app */;
@@ -195,6 +201,9 @@
 			);
 			mainGroup = 4AAFD94D2ECDCD6C002C8615;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4AAFD9802ECDD426002C8615 /* XCRemoteSwiftPackageReference "swift-composable-architecture" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 4AAFD9572ECDCD6C002C8615 /* Products */;
 			projectDirPath = "";
@@ -578,6 +587,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4AAFD9802ECDD426002C8615 /* XCRemoteSwiftPackageReference "swift-composable-architecture" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-composable-architecture.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.23.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4AAFD9812ECDD426002C8615 /* ComposableArchitecture */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4AAFD9802ECDD426002C8615 /* XCRemoteSwiftPackageReference "swift-composable-architecture" */;
+			productName = ComposableArchitecture;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 4AAFD94E2ECDCD6C002C8615 /* Project object */;
 }
